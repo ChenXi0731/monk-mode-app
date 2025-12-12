@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Monk Mode 記帳本</title>
+    <style>
+        /* 簡單美化一下，讓你看得比較順眼 */
+        body {
+            font-family: sans-serif;
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .input-group {
+            margin-bottom: 10px;
+        }
+
+        input {
+            padding: 5px;
+            margin-right: 5px;
+        }
+
+        button {
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background: #f9f9f9;
+            border-bottom: 1px solid #ddd;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .delete-btn {
+            color: red;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>💰 Monk Mode 記帳</h2>
+
+    <div class="input-group">
+        <input type="text" id="expenseName" placeholder="項目 (如: 飯糰)">
+        <input type="number" id="expenseAmount" placeholder="金額 (如: 50)">
+        <button id="addBtn">記帳</button>
+    </div>
+
+    <h3 id="totalDisplay">總資產：NT$ 0</h3>
+
+    <ul id="expenseList">
+    </ul>
+
+    <script src="fetch.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
